@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تسجيل الدخول</title>
+<style>
+body{
+  font-family:Arial;
+  background:#0f2027;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+.card{
+  background:#203a43;
+  padding:25px;
+  border-radius:14px;
+  width:320px;
+  color:#fff;
+}
+input,button{
+  width:100%;
+  padding:12px;
+  margin-top:10px;
+  border:none;
+  border-radius:10px;
+}
+button{
+  background:#2c5364;
+  color:#fff;
+  font-size:16px;
+}
+#message{
+  margin-top:10px;
+  min-height:20px;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+<h2>تسجيل الدخول</h2>
+
+<input id="username" placeholder="اسم المستخدم">
+<input id="password" type="password" placeholder="كلمة المرور">
+
+<button onclick="login()">دخول</button>
+
+<p id="message"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
